@@ -1,0 +1,9 @@
+{
+  "spec": "prism/frame/1",
+  "sha256": "33204688e6766bc19b4e116c6612dc23aa65827b2a306779a601ccd8904d3bfa",
+  "module": "33204688e6766bc19b4e116c6612dc23aa65827b2a306779a601ccd8904d3bfa/prism-frame.mjs",
+  "source": {
+    "repository": "R4-Laboratories/uor-r4",
+    "commit": "b7cf60767480ad3674de4d24fd17a6a31948d30b"
+  }
+}
